@@ -1,0 +1,16 @@
+# Desarrollo de software en la nube
+
+### Integrantes
+- Roberto Parra
+- Manuel Bello
+- Daniela Castellanos
+- Camilo Sánchez
+
+## Documentación API
+Link a la [documentación](https://documenter.getpostman.com/view/16818530/2s84LNUsj3)
+
+## Arquitectura y consideraciones
+Link al [documento](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_castellanos_uniandes_edu_co/ESvEeSnFnRVGm4u7QJxRDjwBk4VWU2p4gZjt5Apwzc2Wgw?e=ztIxdL)
+
+## Escenario y pruebas de estrés
+Link al documento
