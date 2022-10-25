@@ -4,4 +4,4 @@
 - Lizeth Daniela Castellanos
 - Camilo Sánchez
 
-[Link Text](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-DSN/wiki/Entrega-1)
+[Entrega 1](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-DSN/wiki/Entrega-1)
