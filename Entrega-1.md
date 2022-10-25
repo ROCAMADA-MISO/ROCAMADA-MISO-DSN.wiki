@@ -3,8 +3,11 @@
 ### Integrantes
 - Roberto Parra
 - Manuel Bello
-- Daniela Castellanos
+- Lizeth Daniela Castellanos
 - Camilo Sánchez
+
+## Documentación API
+Video del proyecto https://youtu.be/WkNK0df4lEI
 
 ## Documentación API
 Link a la [documentación](https://documenter.getpostman.com/view/16818530/2s84LNUsj3)
