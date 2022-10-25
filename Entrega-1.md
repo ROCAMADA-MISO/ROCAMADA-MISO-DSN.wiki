@@ -6,7 +6,7 @@
 - Lizeth Daniela Castellanos
 - Camilo Sánchez
 
-## Documentación API
+## Video de sustentación
 Video del proyecto https://youtu.be/WkNK0df4lEI
 
 ## Documentación API
