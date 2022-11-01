@@ -7,7 +7,7 @@
 - Camilo Sánchez
 
 ## Video de sustentación
-Video del proyecto 
+Video del proyecto https://www.youtube.com/watch?v=QwFvNdBXG8k
 
 ## Documentación API
 Link a la [documentación](https://documenter.getpostman.com/view/16818530/2s84LNUsj3)
