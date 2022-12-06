@@ -17,4 +17,4 @@ Link a la [documentación](https://documenter.getpostman.com/view/16818530/2s84L
 Link al [documento](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_castellanos_uniandes_edu_co/ERKdxy7Wj0xOo-gBor8yNbQBH2w27qZA59TlIDmJxtqQrA?e=cXbd1W)
 
 ## Escenario y pruebas de estrés
-Link al [documento]()
+Link al [documento](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_castellanos_uniandes_edu_co/EdJnp4mOlkdHn0Bacb0H1B0BQeOSIq2yVj7gCA68XktF_g?e=I7obIp)
